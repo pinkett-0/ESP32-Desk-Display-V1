@@ -1,8 +1,8 @@
-#include "cat.h"
+#include "buddy.h"
 
 
 static void drawFrame(const char* const lines[], int count, int yOffset = 0, int xOffset = 0) {
-  StickCP2.Display.setTextColor(CAT_BROWN, BLACK);
+  StickCP2.Display.setTextColor(BUDDY_BROWN, BLACK);
   StickCP2.Display.setTextSize(1);
   int lineH = 12;
   int totalH = count * lineH;
@@ -36,10 +36,10 @@ static void doSleep(uint32_t t) {
   // Z particles
   int p1 = t % 10;
   int p2 = (t + 4) % 10;
-  StickCP2.Display.setTextColor(DUCK_DIM, BLACK);
+  StickCP2.Display.setTextColor(BUDDY_DIMWHITE, BLACK);
   StickCP2.Display.setCursor(CX - 2 + p1, 34 - p1 * 2);
   StickCP2.Display.print("z");
-  StickCP2.Display.setTextColor(DUCK_WHITE, BLACK);
+  StickCP2.Display.setTextColor(BUDDY_WHITE, BLACK);
   StickCP2.Display.setCursor(CX + 0 + p2, 36 - p2);
   StickCP2.Display.print("Z");
 }

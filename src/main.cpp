@@ -1,10 +1,7 @@
 #include "M5StickCPlus2.h"
-#include "buddies/duck.h"
-#include "buddies/shark.h"
-#include "buddies/cat.h"
-#include "buddies/octopus.h"
 #include "common.h"
 #include "hud.h"
+#include "buddy.h"
 
 
 uint32_t t = 0;
@@ -34,14 +31,6 @@ void setup() {
   StickCP2.begin(cfg);
   StickCP2.Display.setRotation(0);
   StickCP2.Display.fillScreen(BLACK);
-
-  // Set RTC — remove after confirmed working
-  m5::rtc_date_t date;
-  date.weekDay = 4;
-  date.date = 5;
-  date.month = 6;
-  date.year = 2026;
-  StickCP2.Rtc.setDate(date);
 }
 
 void loop() {
