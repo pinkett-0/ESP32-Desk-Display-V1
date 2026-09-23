@@ -81,4 +81,4 @@ lib_ignore =
 
 ## Credits
 
-Built on top of [claude-desktop-buddy](https://github.com/anthropics/claude-desktop-buddy) by Felix Rieseberg at Anthropic.
+Inspired by [claude-desktop-buddy](https://github.com/anthropics/claude-desktop-buddy) by Felix Rieseberg at Anthropic.
