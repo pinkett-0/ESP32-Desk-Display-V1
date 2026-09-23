@@ -81,14 +81,14 @@ static void tinyHeart(int x, int y, bool filled, uint16_t col) {
     if (i < hungerLevel_val) {
     // filled circle
     uint16_t col = 0xFFE0;  // yellow
-    StickCP2.Display.fillCircle(x, y, 3, col);  //fillCircle command exists funnily enough. the other repo used it but differently. 
+    StickCP2.Display.fillCircle(x, y, 3, col);  
   } else {
     // empty circle outline
     StickCP2.Display.drawCircle(x, y, 3, 0x4208);
     }
   }
 
-  // health level, inspired by minecraft + original claude repo
+  // health level, inspired by minecraft + original claude buddy repo
   uint8_t healthLevel_val = healthLevel(state);
   for (int i = 0; i < 4; i++) {
     int x = 60 + i * 18;  // heart center x
