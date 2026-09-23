@@ -16,7 +16,7 @@ static void drawFrame(const char* const lines[], int count, int yOffset = 0) {
 }
 
 
-// ─── SLEEP ───  ~12s cycle, 6 poses
+// ─── SLEEP ───  ~12s cycle
 static void doSleep(uint32_t t) {
   static const char* const CURL[5]    = { "            ", "            ", "   .----.   ", "  ( -- -- ) ", "  (~~zz~~)  " };
   static const char* const BREATHE[5] = { "            ", "   .----.   ", "  ( -- -- ) ", "  (______)  ", "  ~~~~~~~~  " };
@@ -47,7 +47,7 @@ static void doSleep(uint32_t t) {
   StickCP2.Display.print("Z");
 }
 
-// ─── IDLE ───  ~14s cycle, 10 poses
+// ─── IDLE ───  ~14s cycle
 static void doIdle(uint32_t t) {
   static const char* const REST[5]    = { "            ", "   .----.   ", "  ( o  o )  ", "  (______)  ", "  /\\/\\/\\/\\  " };
   static const char* const WAVE_A[5]  = { "            ", "   .----.   ", "  ( o  o )  ", "  (______)  ", "  \\/\\/\\/\\/  " };
