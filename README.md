@@ -66,14 +66,8 @@ You can get the M5Stick here: https://docs.m5stack.com/en/core/StickC-Plus2
 ---
 
 ## Pets
-
-| Pet | Introduction |
-|---|---|
-| Duck | A sociable pet, the default. 🦆|
-| Shark | Not as mean-tempered as most assume, when observed. 🦈|
-| Cat | Sleepy, playful creature 😼|
-| Octopus | Zero thoughts, floating aimlessly 🐙|
-
+A duck, shark, cat, and octopus 
+<img width="212" height="395" alt="image" src="https://github.com/user-attachments/assets/23152e5e-a34f-47c4-8d45-87d4f56c79bd" />
 
 ---
 
