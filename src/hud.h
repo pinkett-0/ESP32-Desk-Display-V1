@@ -6,7 +6,7 @@
 
 #define HUD_Y 130  // where the bottom half starts
 
-// pre-drawn heart shape since the display doesn't support custom heart-shapes. ==========================================
+// pre-drawn heart shape since the display doesn't support custom heart-shapes. 
 
 static void tinyHeart(int x, int y, bool filled, uint16_t col) {
   if (filled) {
@@ -21,8 +21,7 @@ static void tinyHeart(int x, int y, bool filled, uint16_t col) {
   }
 }
 
-// printing indicator headers ====================================================================================================
-
+// printing indicator headers 
  inline void renderHUD(PetState state) {
   // Health bar label
   StickCP2.Display.setTextSize(1);
@@ -54,7 +53,7 @@ static void tinyHeart(int x, int y, bool filled, uint16_t col) {
   StickCP2.Display.setCursor(8, HUD_Y + 80);
   StickCP2.Display.print(stateSocial(state));
 
-// creating physical indicators ================================================================================================
+// creating physical indicators 
 
   // Energy bar — 5 blocks, filled based on energyLevel
   uint8_t energyLevel_val = energyLevel(state);
@@ -66,7 +65,7 @@ static void tinyHeart(int x, int y, bool filled, uint16_t col) {
       uint16_t col;
       if (i < 2)      col = 0xFFE0;  // yellow
       else            col = 0xFFE0;  // yellow
-      StickCP2.Display.fillRect(x, y, 10, 8, col);  // here, fillRect is just fill rectangle!
+      StickCP2.Display.fillRect(x, y, 10, 8, col);  // here, fillRect is just fill rectangle
     } else {
       // empty block
       StickCP2.Display.drawRect(x, y, 10, 8, 0x4208);
@@ -103,7 +102,7 @@ static void tinyHeart(int x, int y, bool filled, uint16_t col) {
     }
   }
 
-  // level rectangle from claude repo. they should all be low levels. the duck lowest level, 1, cat 2, and shark 10. lol bc sharks are predators 
+  // level rectangle from claude repo. they should all be low levels. the duck lowest level, 1, cat 2, and shark 10. 
   uint8_t PetLevel_val = PetLevel(state);
     int rectX = 8;
     int rectY = HUD_Y + 55;
