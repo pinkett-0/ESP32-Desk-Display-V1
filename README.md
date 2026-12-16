@@ -32,9 +32,10 @@ Inspired by [claude-desktop-buddy](https://github.com/anthropics/claude-desktop-
 ### Firmware
 
 1. Install [VS Code](https://code.visualstudio.com) and the [PlatformIO extension](https://platformio.org)
-2. Clone or download this repo and open the folder in VS Code
-3. Connect the M5StickC Plus2 via USB-C
-4. In `platformio.ini`, confirm the config matches your device:
+2. You'll need the correct driver for the M5STick to work, which is provided in the repo, or you could go directly to the provider's website: [https://wch-ic.com/downloads/CH9102EVT_ZIP.html](https://wch-ic.com/downloads/CH9102EVT_ZIP.html) 
+3. Clone or download this repo and open the folder in VS Code
+4. Connect the M5StickC Plus2 via USB-C
+5. In `platformio.ini`, confirm the config matches your device:
 ```ini
 [env:m5stick-c]
 platform = espressif32
