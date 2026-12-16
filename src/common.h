@@ -11,7 +11,7 @@ enum PetState {
   STATE_COUNT
 };
 
-// Human readable state names
+// State names
 inline const char* stateName(PetState state) {
   switch (state) {
     case STATE_SLEEP:     return "sleep";
