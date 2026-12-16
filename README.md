@@ -32,7 +32,7 @@ Inspired by [claude-desktop-buddy](https://github.com/anthropics/claude-desktop-
 ### Firmware
 
 1. Install [VS Code](https://code.visualstudio.com) and the [PlatformIO extension](https://platformio.org)
-2. You'll need the correct driver for the M5STick to work, which is provided in the repo (CH9102EVT is the name of the driver), or you could go directly to the provider's website: [https://wch-ic.com/downloads/CH9102EVT_ZIP.html](https://wch-ic.com/downloads/CH9102EVT_ZIP.html) 
+2. You'll need the correct driver for the M5STick to work, which is provided in the repo (CH9102EVT is the name of the driver), or you could go directly to the provider's website: [[https://wch-ic.com/downloads/CH9102EVT_ZIP.html](https://wch-ic.com/downloads/CH9102EVT_ZIP.html) ](https://www.wch.cn/products/CH9102.html)
 3. Clone or download this repo
 4. Connect the M5StickC Plus2 via USB-C
 5. Navigate to the PlatformIO extension --> Devices tab, and check if the USB connection shows up under the tab.
