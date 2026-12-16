@@ -12,7 +12,7 @@
 
 //basically just merge all the pet.h files here, that contain arbitrary colors 
 
-// global values shared across all pets =====================================================
+// global values shared across all pets 
 
 //geometry 
 const int BUDDY_X_CENTER = 67;
