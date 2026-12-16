@@ -1,4 +1,4 @@
-# desk-buddy-v1
+# ESP32-Desk-Display-V1
 
 This is the first version of a personal project. I may come back later to improve upon it later on when I've gained more skill, hence the title "v1". 
 
