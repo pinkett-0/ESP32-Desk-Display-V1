@@ -3,6 +3,7 @@
 This is the first version of a personal project. I may come back later to improve upon it later on when I've gained more skill, hence the title "v1". 
 
 A physical desk companion built on an M5StickC Plus2 that lives on your desk. Cycle through four animated pets, change their state with a button press, and watch their personalized mood bars update on screen.
+
 <img width="50%" alt="20261216_014724" src="https://github.com/user-attachments/assets/a5d3db3b-1b96-49f9-8bf1-b187bb830793" />
 
 ---
