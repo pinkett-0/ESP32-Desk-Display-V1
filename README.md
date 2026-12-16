@@ -38,10 +38,13 @@ You can get the M5Stick here: https://docs.m5stack.com/en/core/StickC-Plus2
 5. Connect the M5StickC Plus2 via USB-C
 6. Navigate to the PlatformIO extension --> Devices tab, and check if the USB connection shows up under the tab.
 <img width="1209" height="707" alt="Devices-Screenshot" src="https://github.com/user-attachments/assets/4c950543-0a6c-4b17-ba3c-c11b092c564f" />
+
 7. In the projects tab of PlatformIO, add an existing folder, which should be named 'desk-buddy-v1-main' in your files. Once added, click the 'Open' button to add to your IDE.
 <img width="1156" height="651" alt="Projects-Folder-Screenshot" src="https://github.com/user-attachments/assets/327b5496-05d1-47f1-ab4b-9c6d4e04dac1" />
+
 8. Wait for PlatformIO to finish any updates after opening your folder. After it completes, in the bottom left of your IDE, there should be controls. The checkmark (Platformio: Build), allows you to upload your code to the device.
 <img width="948" height="1059" alt="Build-Screenshot" src="https://github.com/user-attachments/assets/de2d2e9a-44b8-4906-8737-b3dd116f8db7" />
+
 9. Give the code a moment to compile. The success image should look like this in your terminal in the screenshot. You should see the pets on your device now, and be able to cycle through the settings with the controls.
 <img width="1152" height="244" alt="Screenshot 2026-12-15 235526" src="https://github.com/user-attachments/assets/e660e308-d807-468a-bd32-351dafbb1a77" />
 
