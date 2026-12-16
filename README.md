@@ -37,7 +37,7 @@ You can get the M5Stick here: https://docs.m5stack.com/en/core/StickC-Plus2
 4. Clone or download this repo
 5. Connect the M5StickC Plus2 via USB-C
 6. Navigate to the PlatformIO extension --> Devices tab, and check if the USB connection shows up under the tab.
-<img width="1209" height="707" alt="Devices-Screenshot" src="https://github.com/user-attachments/assets/4c950543-0a6c-4b17-ba3c-c11b092c564f" />
+<img width="50%" alt="Devices-Screenshot" src="https://github.com/user-attachments/assets/4c950543-0a6c-4b17-ba3c-c11b092c564f" />
 
 7. In the projects tab of PlatformIO, add an existing folder, which should be named 'desk-buddy-v1-main' in your files. Once added, click the 'Open' button to add to your IDE.
 <img width="1156" height="651" alt="Projects-Folder-Screenshot" src="https://github.com/user-attachments/assets/327b5496-05d1-47f1-ab4b-9c6d4e04dac1" />
