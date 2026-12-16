@@ -32,7 +32,7 @@ You can get the M5Stick here: https://docs.m5stack.com/en/core/StickC-Plus2
 
 1. Install [VS Code](https://code.visualstudio.com) and the [PlatformIO extension](https://platformio.org)
 2. You'll need the correct driver for the M5STick to work, which is provided by the manufacturer of the M5-Stick: https://docs.m5stack.com/en/core/StickC-Plus2 
-<img width="1279" height="634" alt="driverscreenshot" src="https://github.com/user-attachments/assets/2409fb42-1f06-4721-b500-8010b9d03b2b" />
+<img width="75%" alt="driverscreenshot" src="https://github.com/user-attachments/assets/2409fb42-1f06-4721-b500-8010b9d03b2b" />
 
 4. Clone or download this repo
 5. Connect the M5StickC Plus2 via USB-C
