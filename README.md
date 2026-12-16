@@ -67,8 +67,7 @@ You can get the M5Stick here: https://docs.m5stack.com/en/core/StickC-Plus2
 
 ## Pets
 A duck, shark, cat, and octopus 
-
-
+```
    /\\_/\\    
   ( o   o ) 
   (  w   )  
@@ -90,7 +89,7 @@ _--~~~  ~~---___.´/
   ( __ __ ) 
   (______)  
   ~~~~~~~~  
-
+```
 ---
 
 ## Credits
