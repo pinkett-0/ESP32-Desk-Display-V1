@@ -33,21 +33,31 @@ You can get the M5Stick here: https://docs.m5stack.com/en/core/StickC-Plus2
 1. Install [VS Code](https://code.visualstudio.com) and the [PlatformIO extension](https://platformio.org)
 2. You'll need the correct driver for the M5STick to work, which is provided in the repo (CH9102EVT is the name of the driver), or you could go directly to the provider's website:
 [https://www.wch.cn/products/CH9102.html](https://www.wch-ic.com/downloads/CH343SER_ZIP.html) (a translator may be needed, since the site is in Chinese). The correct driver to download is shown below:
+<div align="center">
 <img width="75%" alt="DriverSpecifications-Screenshot" src="https://github.com/user-attachments/assets/b5c83a1b-6fed-4be6-b5e8-fa99c7a59947" />
+</div>
 
 4. Clone or download this repo
 5. Connect the M5StickC Plus2 via USB-C
 6. Navigate to the PlatformIO extension --> Devices tab, and check if the USB connection shows up under the tab.
+<div align="center">
 <img width="75%" alt="Devices-Screenshot" src="https://github.com/user-attachments/assets/4c950543-0a6c-4b17-ba3c-c11b092c564f" />
+</div>
 
-7. In the projects tab of PlatformIO, add an existing folder, which should be named 'desk-buddy-v1-main' in your files. Once added, click the 'Open' button to add to your IDE.
+8. In the projects tab of PlatformIO, add an existing folder, which should be named 'desk-buddy-v1-main' in your files. Once added, click the 'Open' button to add to your IDE.
+<div align="center">
 <img width="75%" alt="Projects-Folder-Screenshot" src="https://github.com/user-attachments/assets/327b5496-05d1-47f1-ab4b-9c6d4e04dac1" />
+</div>
 
-8. Wait for PlatformIO to finish any updates after opening your folder. After it completes, in the bottom left of your IDE, there should be controls. The checkmark (Platformio: Build), allows you to upload your code to the device.
+9. Wait for PlatformIO to finish any updates after opening your folder. After it completes, in the bottom left of your IDE, there should be controls. The checkmark (Platformio: Build), allows you to upload your code to the device.
+<div align="center">
 <img width="75%" height="1059" alt="Build-Screenshot" src="https://github.com/user-attachments/assets/de2d2e9a-44b8-4906-8737-b3dd116f8db7" />
+</div>
 
-9. Give the code a moment to compile. The success image should look like this in your terminal in the screenshot. You should see the pets on your device now, and be able to cycle through the settings with the controls.
+10. Give the code a moment to compile. The success image should look like this in your terminal in the screenshot. You should see the pets on your device now, and be able to cycle through the settings with the controls.
+<div align="center">
 <img width="75%" height="244" alt="Screenshot 2026-12-15 235526" src="https://github.com/user-attachments/assets/e660e308-d807-468a-bd32-351dafbb1a77" />
+</div>
 
 ---
 
