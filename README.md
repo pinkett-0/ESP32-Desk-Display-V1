@@ -34,6 +34,7 @@ You can get the M5Stick here: https://docs.m5stack.com/en/core/StickC-Plus2
 2. You'll need the correct driver for the M5STick to work, which is provided in the repo (CH9102EVT is the name of the driver), or you could go directly to the provider's website:
 [https://www.wch.cn/products/CH9102.html](https://www.wch-ic.com/downloads/CH343SER_ZIP.html) (a translator may be needed, since the site is in Chinese). The correct driver to download is shown below:
 <img width="75%" alt="DriverSpecifications-Screenshot" src="https://github.com/user-attachments/assets/b5c83a1b-6fed-4be6-b5e8-fa99c7a59947" />
+
 4. Clone or download this repo
 5. Connect the M5StickC Plus2 via USB-C
 6. Navigate to the PlatformIO extension --> Devices tab, and check if the USB connection shows up under the tab.
